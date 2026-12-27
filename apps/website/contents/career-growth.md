@@ -31,7 +31,7 @@ After being hired, it's crucial to focus on your career growth so you don't stag
 - [Engineers Survival Guide](https://www.amazon.com/Engineers-Survival-Guide-Facebook-Microsoft/dp/B09MBZBGFK)
 - [The Coding Career Handbook](https://learninpublic.org/)
 - [The Complete Software Developer's Career Guide](https://www.amazon.com/Complete-Software-Developers-Career-Guide-ebook/dp/B073X6GNJ1)
-- [Omar Halabieh 90-day career blueprint](https://www.omarhalabieh.com/90-day-career-blueprint/)
+- [Omar Halabieh 90-day career blueprint](https://web.archive.org/web/20251229175234/https://www.omarhalabieh.com/90-day-career-blueprint/)
 - [StaffEng.com – Stories of reaching Staff-plus engineering roles](https://staffeng.com/)
 - [Get Promoted](https://www.amazon.com/Get-Promoted-Really-Missing-Holding-ebook/dp/B09WGJVR4Z)
 

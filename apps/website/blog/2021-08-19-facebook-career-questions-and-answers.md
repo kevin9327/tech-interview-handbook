@@ -261,7 +261,7 @@ Longer answer: Interns are assigned a project which usually have a pre-defined t
 
 There are two main orgs in FB SG - Commerce Engineering and Ads & Business Products. The Commerce Engineering teams in Singapore build e-commerce websites to sell Facebook's hardware devices (Quest, Portal) and also sees through the rest of the lifecycle of a purchase - support center, returns, warranties. I'm in the Commerce Engineering org and my team manages https://www.oculus.com and https://portal.facebook.com. I don't know too much about the Ads side of things.
 
-Read an [article about my manager, Nishita Agarwal](https://www.facebook.com/careers/life/help-10-peopleor-billions/), which mentions empathy as a key trait.
+Read an [article about my manager, Nishita Agarwal](https://web.archive.org/web/20210803094130/https://www.facebook.com/careers/life/help-10-peopleor-billions/), which mentions empathy as a key trait.
 
 There's also an [article about Software Engineering in APAC](https://www.facebook.com/careers/life/software-engineering-in-apac) on the Facebook Careers blog.
 
